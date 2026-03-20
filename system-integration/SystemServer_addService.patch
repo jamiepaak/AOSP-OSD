@@ -1,0 +1,9 @@
++import com.sk.server.OsdManagerService;
+
+// startOtherServices():
++        try {
++            Slog.i(TAG, "SK OSD Manager Service");
++            ServiceManager.addService("sk_osd", new OsdManagerService(context));
++        } catch (Throwable e) {
++            Slog.e(TAG, "SK OSD 서비스 시작 실패", e);
++        }
